@@ -51,6 +51,8 @@ if (FALSE) {
   attachment::att_amend_desc()
   fs::file_create("AGENTS.md")
   usethis::use_build_ignore("AGENTS.md")
+  fs::file_create("CHANGELOG.md")
+  usethis::use_build_ignore("CHANGELOG.md")
   usethis::use_directory(".cursor", ignore = TRUE)
   fs::file_create(".cursor/mcp.json")
   fs::file_create(".cursor/mcp.env")
@@ -62,5 +64,11 @@ if (FALSE) {
 if (FALSE) {
   usethis::use_git()
   usethis::use_github()
+}
+
+# inst ------------------------------------------------------------------------------------------------------------
+
+if (FALSE) {
+  c("inst/extdata", "inst/config")
 }
 
