@@ -1,0 +1,4 @@
+^dev$
+^gdaltargets\.code-workspace$
+^gdaltargets\.Rproj$
+^\.Rproj\.user$
