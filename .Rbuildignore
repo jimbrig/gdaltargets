@@ -2,3 +2,5 @@
 ^gdaltargets\.code-workspace$
 ^gdaltargets\.Rproj$
 ^\.Rproj\.user$
+^AGENTS\.md$
+^\.cursor$

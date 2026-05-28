@@ -49,4 +49,18 @@ if (FALSE) {
   c("R", "scripts", "check", "docs", "scratch") |>
     purrr::walk(~ fs::dir_create(file.path("dev", .x), recurse = TRUE))
   attachment::att_amend_desc()
+  fs::file_create("AGENTS.md")
+  usethis::use_build_ignore("AGENTS.md")
+  usethis::use_directory(".cursor", ignore = TRUE)
+  fs::file_create(".cursor/mcp.json")
+  fs::file_create(".cursor/mcp.env")
+  usethis::use_git_ignore(c("mcp.env"), ".cursor")
 }
+
+# git/github ------------------------------------------------------------------------------------------------------
+
+if (FALSE) {
+  usethis::use_git()
+  usethis::use_github()
+}
+
